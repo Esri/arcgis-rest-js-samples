@@ -1,0 +1,34 @@
+{
+  "name": "arcgis-rest-js-samples",
+  "version": "1.0.0",
+  "description": "Sample code for ArcGIS REST JS.",
+  "keywords": [
+    "open-source",
+    "arcgis",
+    "talk",
+    "esri",
+    "arcgis-rest-js",
+    "ds-europe",
+    "technical-session",
+    "ds-2025"
+  ],
+  "homepage": "https://github.com/Esri/arcgis-rest-js-samples#readme",
+  "bugs": {
+    "url": "https://github.com/Esri/arcgis-rest-js-samples/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Esri/arcgis-rest-js-samples.git"
+  },
+  "license": "Apache-2.0",
+  "author": "Esri Inc.",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "devDependencies": {
+    "browser-sync": "^3.0.4",
+    "globby": "^15.0.0"
+  }
+}
